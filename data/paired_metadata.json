@@ -1,5 +1,5 @@
 {
-  "at": 1796499268,
+  "at": 1796519573,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -4711,7 +4711,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2100,
+      "long_position_limit": 1800,
       "short_position_limit": 1300
     },
     "BCHGBP": {
@@ -9497,7 +9497,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 200000,
-      "short_position_limit": 140000
+      "short_position_limit": 120000
     },
     "DOTGBP": {
       "altname": "DOTGBP",
@@ -11946,7 +11946,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 470000,
+      "long_position_limit": 520000,
       "short_position_limit": 390000
     },
     "FARTCOINUSD": {
@@ -17282,7 +17282,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 85000,
-      "short_position_limit": 42000
+      "short_position_limit": 37000
     },
     "LINKGBP": {
       "altname": "LINKGBP",
@@ -17472,7 +17472,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 58000,
+      "long_position_limit": 52000,
       "short_position_limit": 52000
     },
     "LINKXBT": {
@@ -20101,7 +20101,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 6700,
+      "long_position_limit": 7400,
       "short_position_limit": 7100
     },
     "NEAREUR": {
@@ -26052,7 +26052,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 620000,
-      "short_position_limit": 560000
+      "short_position_limit": 620000
     },
     "SCOREUR": {
       "altname": "SCOREUR",
@@ -35857,7 +35857,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 110,
+      "long_position_limit": 130,
       "short_position_limit": 130
     },
     "XETHZEUR": {
@@ -37175,7 +37175,7 @@
       "tick_size": "0.1",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 7,
+      "long_position_limit": 8,
       "short_position_limit": 7
     },
     "XXBTZEUR": {
