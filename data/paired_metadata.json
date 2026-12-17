@@ -1,5 +1,5 @@
 {
-  "at": 1797537546,
+  "at": 1797550215,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -7743,7 +7743,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1500,
+      "long_position_limit": 1700,
       "short_position_limit": 1500
     },
     "COMPUSD": {
@@ -9378,7 +9378,7 @@
       "tick_size": "0.0000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 3600000,
+      "long_position_limit": 3200000,
       "short_position_limit": 0
     },
     "DOLOEUR": {
@@ -12746,7 +12746,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 910000,
-      "short_position_limit": 420000
+      "short_position_limit": 470000
     },
     "FLREUR": {
       "altname": "FLREUR",
@@ -12811,7 +12811,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 8000000,
+      "long_position_limit": 7100000,
       "short_position_limit": 5600000
     },
     "FLUXEUR": {
@@ -17155,7 +17155,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 340000,
+      "long_position_limit": 300000,
       "short_position_limit": 130000
     },
     "LIGHTERUSD": {
@@ -26239,7 +26239,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3200000,
-      "short_position_limit": 3800000
+      "short_position_limit": 4200000
     },
     "SCXBT": {
       "altname": "SCXBT",
@@ -27720,7 +27720,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 13000,
+      "long_position_limit": 15000,
       "short_position_limit": 13000
     },
     "SOLVEUR": {
@@ -29183,7 +29183,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 380000,
+      "long_position_limit": 420000,
       "short_position_limit": 150000
     },
     "SWARMSEUR": {
@@ -34702,7 +34702,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4200000,
+      "long_position_limit": 4700000,
       "short_position_limit": 4000000
     },
     "WMTXEUR": {
@@ -38743,7 +38743,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2700000,
+      "long_position_limit": 3000000,
       "short_position_limit": 2100000
     },
     "ZORAEUR": {
