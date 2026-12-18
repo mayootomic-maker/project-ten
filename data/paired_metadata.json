@@ -1,5 +1,5 @@
 {
-  "at": 1797550215,
+  "at": 1797561573,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -6329,7 +6329,7 @@
       "tick_size": "0.000000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 47000000000,
+      "long_position_limit": 52000000000,
       "short_position_limit": 20000000000
     },
     "BONZOUSD": {
@@ -11974,7 +11974,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 640000,
-      "short_position_limit": 530000
+      "short_position_limit": 590000
     },
     "FARTCOINUSD": {
       "altname": "FARTCOINUSD",
@@ -12521,7 +12521,7 @@
       "tick_size": "0.00000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 8800,
+      "long_position_limit": 7900,
       "short_position_limit": 5200
     },
     "FISEUR": {
@@ -12713,7 +12713,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 720000,
-      "short_position_limit": 420000
+      "short_position_limit": 470000
     },
     "FLOWUSD": {
       "altname": "FLOWUSD",
@@ -12779,7 +12779,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2600000,
-      "short_position_limit": 2600000
+      "short_position_limit": 2300000
     },
     "FLRUSD": {
       "altname": "FLRUSD",
@@ -14931,7 +14931,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 5600,
-      "short_position_limit": 4400
+      "short_position_limit": 3900
     },
     "HYPEUSD": {
       "altname": "HYPEUSD",
@@ -36333,7 +36333,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 13000,
-      "short_position_limit": 7000
+      "short_position_limit": 7800
     },
     "XLTCZJPY": {
       "altname": "LTCJPY",
