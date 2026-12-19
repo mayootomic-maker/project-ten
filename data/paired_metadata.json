@@ -1,5 +1,5 @@
 {
-  "at": 1797690597,
+  "at": 1797705818,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1686,7 +1686,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 8000000,
-      "short_position_limit": 4700000
+      "short_position_limit": 5200000
     },
     "ALGOUSDC": {
       "altname": "ALGOUSDC",
@@ -9993,7 +9993,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 620000,
-      "short_position_limit": 420000
+      "short_position_limit": 470000
     },
     "DYMEUR": {
       "altname": "DYMEUR",
@@ -10667,7 +10667,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 5800,
-      "short_position_limit": 1900
+      "short_position_limit": 2100
     },
     "EPTEUR": {
       "altname": "EPTEUR",
@@ -11840,7 +11840,7 @@
       "ordermin": "0.35",
       "costmin": "0.5",
       "tick_size": "0.0001",
-      "status": "cancel_only",
+      "status": "online",
       "execution_venue": "international"
     },
     "EVEUR": {
@@ -22974,7 +22974,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3900000,
-      "short_position_limit": 1800000
+      "short_position_limit": 2000000
     },
     "PONDEUR": {
       "altname": "PONDEUR",
@@ -26238,7 +26238,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 3200000,
+      "long_position_limit": 3600000,
       "short_position_limit": 4200000
     },
     "SCXBT": {
@@ -28754,7 +28754,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 98000,
-      "short_position_limit": 45000
+      "short_position_limit": 50000
     },
     "SUIUSD": {
       "altname": "SUIUSD",
@@ -32876,7 +32876,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 12000,
+      "long_position_limit": 14000,
       "short_position_limit": 650
     },
     "USDTZUSD": {
@@ -35770,7 +35770,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 6400000,
-      "short_position_limit": 5500000
+      "short_position_limit": 6100000
     },
     "XDPUSD": {
       "altname": "XDPUSD",
@@ -36332,8 +36332,8 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 15000,
-      "short_position_limit": 9500
+      "long_position_limit": 17000,
+      "short_position_limit": 11000
     },
     "XLTCZJPY": {
       "altname": "LTCJPY",
