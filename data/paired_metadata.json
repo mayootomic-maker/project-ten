@@ -1,5 +1,5 @@
 {
-  "at": 1797795503,
+  "at": 1797807016,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -3296,7 +3296,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 170000,
+      "long_position_limit": 190000,
       "short_position_limit": 93000
     },
     "ATOMGBP": {
@@ -8853,7 +8853,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 87000,
+      "long_position_limit": 96000,
       "short_position_limit": 80000
     },
     "DASHEUR": {
@@ -12712,7 +12712,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 890000,
+      "long_position_limit": 980000,
       "short_position_limit": 580000
     },
     "FLOWUSD": {
@@ -20188,7 +20188,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 120000,
+      "long_position_limit": 100000,
       "short_position_limit": 74000
     },
     "NEARUSD": {
@@ -22290,7 +22290,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 63000000000,
-      "short_position_limit": 32000000000
+      "short_position_limit": 36000000000
     },
     "PEPEGBP": {
       "altname": "PEPEGBP",
@@ -30267,7 +30267,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 240000,
-      "short_position_limit": 95000
+      "short_position_limit": 110000
     },
     "TONUSDC": {
       "altname": "TONUSDC",
