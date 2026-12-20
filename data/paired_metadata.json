@@ -1,5 +1,5 @@
 {
-  "at": 1797716638,
+  "at": 1797725165,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1685,7 +1685,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 8000000,
+      "long_position_limit": 8900000,
       "short_position_limit": 5200000
     },
     "ALGOUSDC": {
@@ -6330,7 +6330,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 52000000000,
-      "short_position_limit": 20000000000
+      "short_position_limit": 23000000000
     },
     "BONZOUSD": {
       "altname": "BONZOUSD",
@@ -12713,7 +12713,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 890000,
-      "short_position_limit": 520000
+      "short_position_limit": 580000
     },
     "FLOWUSD": {
       "altname": "FLOWUSD",
@@ -17156,7 +17156,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 300000,
-      "short_position_limit": 130000
+      "short_position_limit": 150000
     },
     "LIGHTERUSD": {
       "altname": "LIGHTERUSD",
@@ -21490,7 +21490,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1500000,
-      "short_position_limit": 950000
+      "short_position_limit": 1100000
     },
     "ORCAEUR": {
       "altname": "ORCAEUR",
@@ -25873,7 +25873,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1200000,
-      "short_position_limit": 610000
+      "short_position_limit": 680000
     },
     "SANDXBT": {
       "altname": "SANDXBT",
@@ -35918,7 +35918,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 43000,
+      "long_position_limit": 48000,
       "short_position_limit": 17000
     },
     "XETHXXBT": {
@@ -37577,7 +37577,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5200000,
+      "long_position_limit": 5800000,
       "short_position_limit": 3200000
     },
     "XXMRXXBT": {
