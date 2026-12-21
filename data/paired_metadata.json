@@ -1,5 +1,5 @@
 {
-  "at": 1797807016,
+  "at": 1797817052,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1686,7 +1686,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 8900000,
-      "short_position_limit": 5200000
+      "short_position_limit": 5800000
     },
     "ALGOUSDC": {
       "altname": "ALGOUSDC",
@@ -3442,7 +3442,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 16000,
-      "short_position_limit": 6500
+      "short_position_limit": 7200
     },
     "AUCTIONEUR": {
       "altname": "AUCTIONEUR",
@@ -9611,7 +9611,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1100000,
-      "short_position_limit": 650000
+      "short_position_limit": 720000
     },
     "DOTUSDC": {
       "altname": "DOTUSDC",
@@ -10666,7 +10666,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5800,
+      "long_position_limit": 6400,
       "short_position_limit": 2100
     },
     "EPTEUR": {
@@ -16299,7 +16299,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 410000,
+      "long_position_limit": 460000,
       "short_position_limit": 240000
     },
     "KAVAUSD": {
@@ -19132,7 +19132,7 @@
       "tick_size": "0.0000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 64000000,
+      "long_position_limit": 71000000,
       "short_position_limit": 30000000
     },
     "MEZOUSD": {
