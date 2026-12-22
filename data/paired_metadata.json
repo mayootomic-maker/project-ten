@@ -1,5 +1,5 @@
 {
-  "at": 1797964580,
+  "at": 1797982298,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -2802,7 +2802,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4000000,
-      "short_position_limit": 1900000
+      "short_position_limit": 2100000
     },
     "ARCEUR": {
       "altname": "ARCEUR",
@@ -6661,7 +6661,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 23000,
+      "long_position_limit": 26000,
       "short_position_limit": 0
     },
     "CAMPEUR": {
@@ -12778,7 +12778,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2300000,
+      "long_position_limit": 2000000,
       "short_position_limit": 2000000
     },
     "FLRUSD": {
@@ -17892,8 +17892,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5400,
-      "short_position_limit": 5500
+      "long_position_limit": 4300,
+      "short_position_limit": 4600
     },
     "LRCUSD": {
       "altname": "LRCUSD",
@@ -19640,7 +19640,7 @@
       "tick_size": "0.00000000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 720000000000,
+      "long_position_limit": 640000000000,
       "short_position_limit": 240000000000
     },
     "MONEUR": {
@@ -20123,7 +20123,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 440,
-      "short_position_limit": 210
+      "short_position_limit": 170
     },
     "NANOUSD": {
       "altname": "NANOUSD",
@@ -26106,7 +26106,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 840000,
-      "short_position_limit": 2100000
+      "short_position_limit": 1800000
     },
     "SCOREUR": {
       "altname": "SCOREUR",
