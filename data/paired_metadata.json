@@ -1,5 +1,5 @@
 {
-  "at": 1797940381,
+  "at": 1797964580,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -212,7 +212,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3500,
-      "short_position_limit": 2400
+      "short_position_limit": 2700
     },
     "AAVEGBP": {
       "altname": "AAVEGBP",
@@ -274,7 +274,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 6500,
-      "short_position_limit": 3100
+      "short_position_limit": 3500
     },
     "AAVEXBT": {
       "altname": "AAVEXBT",
@@ -3358,7 +3358,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 220000,
+      "long_position_limit": 250000,
       "short_position_limit": 79000
     },
     "ATOMUSDC": {
@@ -4739,7 +4739,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2000,
-      "short_position_limit": 1300
+      "short_position_limit": 1500
     },
     "BCHGBP": {
       "altname": "BCHGBP",
@@ -4826,7 +4826,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3100,
-      "short_position_limit": 1500
+      "short_position_limit": 1700
     },
     "BCHUSDC": {
       "altname": "BCHUSDC",
@@ -8821,7 +8821,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 130000,
-      "short_position_limit": 260000
+      "short_position_limit": 230000
     },
     "DAIUSDT": {
       "altname": "DAIUSDT",
@@ -10877,7 +10877,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 93,
-      "short_position_limit": 55
+      "short_position_limit": 61
     },
     "ETHCHF": {
       "altname": "ETHCHF",
@@ -12119,7 +12119,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2600000,
-      "short_position_limit": 1700000
+      "short_position_limit": 1500000
     },
     "FFUSD": {
       "altname": "FFUSD",
@@ -16333,7 +16333,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 510000,
-      "short_position_limit": 230000
+      "short_position_limit": 260000
     },
     "KEEPUSD": {
       "altname": "KEEPUSD",
@@ -17155,7 +17155,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 300000,
+      "long_position_limit": 340000,
       "short_position_limit": 170000
     },
     "LIGHTERUSD": {
@@ -17432,7 +17432,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 170000,
+      "long_position_limit": 150000,
       "short_position_limit": 130000
     },
     "LINKUSDC": {
@@ -17526,7 +17526,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 46000,
+      "long_position_limit": 51000,
       "short_position_limit": 32000
     },
     "LINKXBT": {
@@ -17892,8 +17892,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 8900,
-      "short_position_limit": 7500
+      "long_position_limit": 5400,
+      "short_position_limit": 5500
     },
     "LRCUSD": {
       "altname": "LRCUSD",
@@ -27720,7 +27720,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 15000,
+      "long_position_limit": 13000,
       "short_position_limit": 13000
     },
     "SOLVEUR": {
@@ -29686,7 +29686,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5600,
+      "long_position_limit": 5000,
       "short_position_limit": 3100
     },
     "TBTCEUR": {
@@ -30601,7 +30601,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 56000,
+      "long_position_limit": 50000,
       "short_position_limit": 30000
     },
     "TRUMPUSD": {
@@ -31693,7 +31693,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 520000,
+      "long_position_limit": 580000,
       "short_position_limit": 590000
     },
     "USDCCAD": {
@@ -34854,7 +34854,7 @@
       "ordermin": "0.05",
       "costmin": "0.5",
       "tick_size": "0.01",
-      "status": "post_only",
+      "status": "online",
       "execution_venue": "international",
       "long_position_limit": 0,
       "short_position_limit": 0
