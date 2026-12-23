@@ -1,5 +1,5 @@
 {
-  "at": 1797982298,
+  "at": 1797996986,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -8854,7 +8854,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 96000,
-      "short_position_limit": 71000
+      "short_position_limit": 63000
     },
     "DASHEUR": {
       "altname": "DASHEUR",
@@ -12427,7 +12427,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 260000,
-      "short_position_limit": 170000
+      "short_position_limit": 190000
     },
     "FILGBP": {
       "altname": "FILGBP",
@@ -17893,7 +17893,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4300,
-      "short_position_limit": 4600
+      "short_position_limit": 3000
     },
     "LRCUSD": {
       "altname": "LRCUSD",
@@ -17925,8 +17925,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 270000,
-      "short_position_limit": 210000
+      "long_position_limit": 240000,
+      "short_position_limit": 180000
     },
     "LSETHETH": {
       "altname": "LSETHETH",
@@ -26881,7 +26881,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1700000,
+      "long_position_limit": 1900000,
       "short_position_limit": 0
     },
     "SLXEUR": {
@@ -36886,7 +36886,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1300000,
-      "short_position_limit": 1300000
+      "short_position_limit": 1100000
     },
     "XRPUSDT": {
       "altname": "XRPUSDT",
