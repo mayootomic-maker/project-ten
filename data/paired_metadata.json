@@ -1,5 +1,5 @@
 {
-  "at": 1798047666,
+  "at": 1798064040,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -819,7 +819,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2800000,
+      "long_position_limit": 2500000,
       "short_position_limit": 1900000
     },
     "ADAXBT": {
@@ -8821,7 +8821,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 130000,
-      "short_position_limit": 230000
+      "short_position_limit": 200000
     },
     "DAIUSDT": {
       "altname": "DAIUSDT",
@@ -8854,7 +8854,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 96000,
-      "short_position_limit": 63000
+      "short_position_limit": 56000
     },
     "DASHEUR": {
       "altname": "DASHEUR",
@@ -16191,7 +16191,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 6500000,
+      "long_position_limit": 7200000,
       "short_position_limit": 2600000
     },
     "KASUSDT": {
@@ -17893,7 +17893,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3300,
-      "short_position_limit": 1600
+      "short_position_limit": 2700
     },
     "LRCUSD": {
       "altname": "LRCUSD",
@@ -28754,7 +28754,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 130000,
-      "short_position_limit": 62000
+      "short_position_limit": 70000
     },
     "SUIUSD": {
       "altname": "SUIUSD",
@@ -34974,7 +34974,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 180,
-      "short_position_limit": 170
+      "short_position_limit": 190
     },
     "XAUTUSDT": {
       "altname": "XAUTUSDT",
