@@ -1,5 +1,5 @@
 {
-  "at": 1798080128,
+  "at": 1798104452,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -607,7 +607,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 93000,
-      "short_position_limit": 84000
+      "short_position_limit": 93000
     },
     "ADAEUR": {
       "altname": "ADAEUR",
@@ -3868,7 +3868,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 88000,
-      "short_position_limit": 71000
+      "short_position_limit": 63000
     },
     "AVAXUSD": {
       "altname": "AVAXUSD",
@@ -10508,7 +10508,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4200000,
+      "long_position_limit": 3700000,
       "short_position_limit": 2600000
     },
     "ENJEUR": {
@@ -15431,7 +15431,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 20000,
-      "short_position_limit": 13000
+      "short_position_limit": 11000
     },
     "INJUSD": {
       "altname": "INJUSD",
@@ -16038,7 +16038,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 390000,
+      "long_position_limit": 350000,
       "short_position_limit": 310000
     },
     "JUPUSD": {
@@ -16299,7 +16299,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 460000,
+      "long_position_limit": 510000,
       "short_position_limit": 240000
     },
     "KAVAUSD": {
@@ -20485,7 +20485,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5000000,
+      "long_position_limit": 4400000,
       "short_position_limit": 4700000
     },
     "NILEUR": {
@@ -21278,7 +21278,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2300000,
-      "short_position_limit": 1100000
+      "short_position_limit": 1300000
     },
     "ONEUSD": {
       "altname": "ONEUSD",
@@ -24057,7 +24057,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 3900,
+      "long_position_limit": 4300,
       "short_position_limit": 2500
     },
     "QTUMEUR": {
@@ -25873,7 +25873,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1800000,
-      "short_position_limit": 830000
+      "short_position_limit": 920000
     },
     "SANDXBT": {
       "altname": "SANDXBT",
@@ -26106,7 +26106,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 840000,
-      "short_position_limit": 1800000
+      "short_position_limit": 1600000
     },
     "SCOREUR": {
       "altname": "SCOREUR",
@@ -26577,7 +26577,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 82000000000,
-      "short_position_limit": 36000000000
+      "short_position_limit": 40000000000
     },
     "SHIBUSDC": {
       "altname": "SHIBUSDC",
@@ -28753,8 +28753,8 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 130000,
-      "short_position_limit": 78000
+      "long_position_limit": 150000,
+      "short_position_limit": 86000
     },
     "SUIUSD": {
       "altname": "SUIUSD",
@@ -29542,7 +29542,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 870000,
-      "short_position_limit": 340000
+      "short_position_limit": 380000
     },
     "TACUSD": {
       "altname": "TACUSD",
@@ -36360,7 +36360,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 19000,
-      "short_position_limit": 13000
+      "short_position_limit": 15000
     },
     "XLTCZJPY": {
       "altname": "LTCJPY",
@@ -37757,7 +37757,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 110000,
+      "long_position_limit": 130000,
       "short_position_limit": 130000
     },
     "XXRPZEUR": {
