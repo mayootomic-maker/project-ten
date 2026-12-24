@@ -1,5 +1,5 @@
 {
-  "at": 1798104452,
+  "at": 1798130681,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1685,7 +1685,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 9800000,
+      "long_position_limit": 11000000,
       "short_position_limit": 5800000
     },
     "ALGOUSDC": {
@@ -2594,7 +2594,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 150000,
+      "long_position_limit": 170000,
       "short_position_limit": 190000
     },
     "APTUSD": {
@@ -9523,7 +9523,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 320000,
+      "long_position_limit": 280000,
       "short_position_limit": 200000
     },
     "DOTGBP": {
@@ -9676,7 +9676,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 200000,
+      "long_position_limit": 230000,
       "short_position_limit": 130000
     },
     "DOTXBT": {
@@ -10666,7 +10666,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 6400,
+      "long_position_limit": 7100,
       "short_position_limit": 2100
     },
     "EPTEUR": {
@@ -17892,8 +17892,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2900,
-      "short_position_limit": 3100
+      "long_position_limit": 3700,
+      "short_position_limit": 3500
     },
     "LRCUSD": {
       "altname": "LRCUSD",
@@ -20122,8 +20122,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 440,
-      "short_position_limit": 140
+      "long_position_limit": 380,
+      "short_position_limit": 120
     },
     "NANOUSD": {
       "altname": "NANOUSD",
@@ -22131,7 +22131,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 74000000,
+      "long_position_limit": 66000000,
       "short_position_limit": 36000000
     },
     "PENGUUSDC": {
@@ -22837,7 +22837,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1400000,
-      "short_position_limit": 930000
+      "short_position_limit": 1100000
     },
     "POLISEUR": {
       "altname": "POLISEUR",
@@ -24058,7 +24058,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4300,
-      "short_position_limit": 2500
+      "short_position_limit": 2800
     },
     "QTUMEUR": {
       "altname": "QTUMEUR",
@@ -28559,7 +28559,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5400000,
+      "long_position_limit": 4800000,
       "short_position_limit": 3000000
     },
     "STRNUSD": {
@@ -28754,7 +28754,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 150000,
-      "short_position_limit": 86000
+      "short_position_limit": 95000
     },
     "SUIUSD": {
       "altname": "SUIUSD",
@@ -29184,7 +29184,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 520000,
-      "short_position_limit": 170000
+      "short_position_limit": 190000
     },
     "SWARMSEUR": {
       "altname": "SWARMSEUR",
@@ -31740,7 +31740,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 700000,
+      "long_position_limit": 780000,
       "short_position_limit": 710000
     },
     "USDCCHF": {
@@ -35429,7 +35429,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4500000,
-      "short_position_limit": 6500000
+      "short_position_limit": 7200000
     },
     "XDCCAD": {
       "altname": "XDCCAD",
@@ -35630,7 +35630,7 @@
       "tick_size": "0.0000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 9800000,
+      "long_position_limit": 8800000,
       "short_position_limit": 7100000
     },
     "XDGGBP": {
@@ -36748,7 +36748,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 74000,
-      "short_position_limit": 62000
+      "short_position_limit": 69000
     },
     "XRPETH": {
       "altname": "XRPETH",
