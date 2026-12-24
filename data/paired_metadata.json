@@ -1,5 +1,5 @@
 {
-  "at": 1798130681,
+  "at": 1798148319,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -12779,7 +12779,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2000000,
-      "short_position_limit": 2000000
+      "short_position_limit": 2300000
     },
     "FLRUSD": {
       "altname": "FLRUSD",
@@ -17925,7 +17925,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 240000,
+      "long_position_limit": 210000,
       "short_position_limit": 180000
     },
     "LSETHETH": {
@@ -18361,7 +18361,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1100000,
+      "long_position_limit": 1300000,
       "short_position_limit": 740000
     },
     "MANAUSDC": {
@@ -19640,7 +19640,7 @@
       "tick_size": "0.00000000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 640000000000,
+      "long_position_limit": 570000000000,
       "short_position_limit": 240000000000
     },
     "MONEUR": {
@@ -25872,7 +25872,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1800000,
+      "long_position_limit": 2000000,
       "short_position_limit": 920000
     },
     "SANDXBT": {
@@ -26329,7 +26329,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4100000,
+      "long_position_limit": 3600000,
       "short_position_limit": 3400000
     },
     "SENTEUR": {
@@ -30861,7 +30861,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2600000,
-      "short_position_limit": 2100000
+      "short_position_limit": 2400000
     },
     "TRXUSDD": {
       "altname": "TRXUSDD",
