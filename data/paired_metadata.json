@@ -1,5 +1,5 @@
 {
-  "at": 1798148319,
+  "at": 1798163356,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -606,7 +606,7 @@
       "tick_size": "0.00000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 93000,
+      "long_position_limit": 110000,
       "short_position_limit": 93000
     },
     "ADAEUR": {
@@ -820,7 +820,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2500000,
-      "short_position_limit": 1900000
+      "short_position_limit": 1700000
     },
     "ADAXBT": {
       "altname": "ADAXBT",
@@ -21241,7 +21241,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 400000,
-      "short_position_limit": 390000
+      "short_position_limit": 430000
     },
     "ONDOUSD": {
       "altname": "ONDOUSD",
@@ -27217,7 +27217,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 140000,
-      "short_position_limit": 63000
+      "short_position_limit": 70000
     },
     "SNXXBT": {
       "altname": "SNXXBT",
@@ -27720,7 +27720,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 13000,
+      "long_position_limit": 15000,
       "short_position_limit": 13000
     },
     "SOLVEUR": {
@@ -28527,7 +28527,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1500000,
-      "short_position_limit": 1700000
+      "short_position_limit": 1500000
     },
     "STRKUSD": {
       "altname": "STRKUSD",
@@ -35946,7 +35946,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 48000,
-      "short_position_limit": 17000
+      "short_position_limit": 15000
     },
     "XETHXXBT": {
       "altname": "ETHXBT",
