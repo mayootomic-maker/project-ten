@@ -1,5 +1,5 @@
 {
-  "at": 1798213519,
+  "at": 1798232141,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -772,7 +772,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 3800000,
+      "long_position_limit": 3400000,
       "short_position_limit": 3000000
     },
     "ADAUSDT": {
@@ -3867,7 +3867,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 88000,
+      "long_position_limit": 79000,
       "short_position_limit": 63000
     },
     "AVAXUSD": {
@@ -12680,7 +12680,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3200000000,
-      "short_position_limit": 930000000
+      "short_position_limit": 1100000000
     },
     "FLOWEUR": {
       "altname": "FLOWEUR",
@@ -18362,7 +18362,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1300000,
-      "short_position_limit": 740000
+      "short_position_limit": 820000
     },
     "MANAUSDC": {
       "altname": "MANAUSDC",
@@ -19640,7 +19640,7 @@
       "tick_size": "0.00000000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 570000000000,
+      "long_position_limit": 510000000000,
       "short_position_limit": 240000000000
     },
     "MONEUR": {
@@ -19698,7 +19698,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 13000000,
+      "long_position_limit": 15000000,
       "short_position_limit": 9600000
     },
     "MOODENGEUR": {
@@ -23764,7 +23764,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 190000000,
+      "long_position_limit": 170000000,
       "short_position_limit": 110000000
     },
     "PUPSEUR": {
@@ -27720,8 +27720,8 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 15000,
-      "short_position_limit": 15000
+      "long_position_limit": 17000,
+      "short_position_limit": 17000
     },
     "SOLVEUR": {
       "altname": "SOLVEUR",
@@ -30634,7 +30634,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 150000,
+      "long_position_limit": 130000,
       "short_position_limit": 79000
     },
     "TRUMPUSDC": {
