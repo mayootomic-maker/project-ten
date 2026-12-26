@@ -1,5 +1,5 @@
 {
-  "at": 1798232141,
+  "at": 1798246561,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1769,7 +1769,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 310000,
-      "short_position_limit": 250000
+      "short_position_limit": 220000
     },
     "ALICEEUR": {
       "altname": "ALICEEUR",
@@ -9611,7 +9611,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1100000,
-      "short_position_limit": 720000
+      "short_position_limit": 640000
     },
     "DOTUSDC": {
       "altname": "DOTUSDC",
@@ -14522,7 +14522,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 9600000,
+      "long_position_limit": 8600000,
       "short_position_limit": 4800000
     },
     "HDXEUR": {
@@ -21489,7 +21489,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2100000,
+      "long_position_limit": 2400000,
       "short_position_limit": 1300000
     },
     "ORCAEUR": {
@@ -23181,7 +23181,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 860000,
+      "long_position_limit": 950000,
       "short_position_limit": 260000
     },
     "PORTALEUR": {
@@ -24057,7 +24057,7 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4300,
+      "long_position_limit": 4800,
       "short_position_limit": 3100
     },
     "QTUMEUR": {
@@ -30977,7 +30977,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 74000000,
-      "short_position_limit": 16000000
+      "short_position_limit": 18000000
     },
     "TUSD": {
       "altname": "TUSD",
@@ -32877,7 +32877,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 14000,
-      "short_position_limit": 800
+      "short_position_limit": 890
     },
     "USDTZUSD": {
       "altname": "USDTUSD",
