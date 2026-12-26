@@ -1,5 +1,5 @@
 {
-  "at": 1798293884,
+  "at": 1798310868,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -2412,7 +2412,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 560000,
-      "short_position_limit": 170000
+      "short_position_limit": 150000
     },
     "APEUSDC": {
       "altname": "APEUSDC",
@@ -5910,7 +5910,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 260,
-      "short_position_limit": 210
+      "short_position_limit": 180
     },
     "BNBUSD": {
       "altname": "BNBUSD",
@@ -16300,7 +16300,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 510000,
-      "short_position_limit": 240000
+      "short_position_limit": 270000
     },
     "KAVAUSD": {
       "altname": "KAVAUSD",
@@ -27720,8 +27720,8 @@
       "tick_size": "0.01",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 17000,
-      "short_position_limit": 17000
+      "long_position_limit": 19000,
+      "short_position_limit": 19000
     },
     "SOLVEUR": {
       "altname": "SOLVEUR",
@@ -28753,7 +28753,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 150000,
+      "long_position_limit": 170000,
       "short_position_limit": 130000
     },
     "SUIUSD": {
@@ -31359,7 +31359,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 67000,
+      "long_position_limit": 60000,
       "short_position_limit": 48000
     },
     "UNITASUSD": {
@@ -32876,7 +32876,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 14000,
+      "long_position_limit": 12000,
       "short_position_limit": 890
     },
     "USDTZUSD": {
@@ -33028,7 +33028,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1500000,
+      "long_position_limit": 1300000,
       "short_position_limit": 0
     },
     "USEUR": {
