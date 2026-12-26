@@ -1,5 +1,5 @@
 {
-  "at": 1798310868,
+  "at": 1798324172,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1768,7 +1768,7 @@
       "tick_size": "0.000000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 310000,
+      "long_position_limit": 270000,
       "short_position_limit": 220000
     },
     "ALICEEUR": {
@@ -6995,7 +6995,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 5200000,
-      "short_position_limit": 3500000
+      "short_position_limit": 3100000
     },
     "CCUSDC": {
       "altname": "CCUSDC",
@@ -7777,7 +7777,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3800,
-      "short_position_limit": 1300
+      "short_position_limit": 1100
     },
     "COMPXBT": {
       "altname": "COMPXBT",
@@ -12746,7 +12746,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1900000,
-      "short_position_limit": 640000
+      "short_position_limit": 710000
     },
     "FLREUR": {
       "altname": "FLREUR",
@@ -17926,7 +17926,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 210000,
-      "short_position_limit": 160000
+      "short_position_limit": 140000
     },
     "LSETHETH": {
       "altname": "LSETHETH",
