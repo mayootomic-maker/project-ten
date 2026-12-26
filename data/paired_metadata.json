@@ -1,5 +1,5 @@
 {
-  "at": 1798246561,
+  "at": 1798268429,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -2764,7 +2764,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1600000,
+      "long_position_limit": 1400000,
       "short_position_limit": 950000
     },
     "ARBUSD": {
@@ -9610,7 +9610,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1100000,
+      "long_position_limit": 980000,
       "short_position_limit": 640000
     },
     "DOTUSDC": {
@@ -9643,8 +9643,8 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 140000,
-      "short_position_limit": 86000
+      "long_position_limit": 120000,
+      "short_position_limit": 77000
     },
     "DOTUSDT": {
       "altname": "DOTUSDT",
@@ -14227,7 +14227,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4800000,
+      "long_position_limit": 4300000,
       "short_position_limit": 3600000
     },
     "GRTXBT": {
@@ -15430,7 +15430,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 20000,
+      "long_position_limit": 17000,
       "short_position_limit": 11000
     },
     "INJUSD": {
@@ -16075,7 +16075,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 880000,
+      "long_position_limit": 790000,
       "short_position_limit": 420000
     },
     "KAITOEUR": {
@@ -17433,7 +17433,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 150000,
-      "short_position_limit": 130000
+      "short_position_limit": 110000
     },
     "LINKUSDC": {
       "altname": "LINKUSDC",
@@ -17479,8 +17479,8 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 38000,
-      "short_position_limit": 29000
+      "long_position_limit": 42000,
+      "short_position_limit": 32000
     },
     "LINKUSDT": {
       "altname": "LINKUSDT",
@@ -17892,7 +17892,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5200,
+      "long_position_limit": 6400,
       "short_position_limit": 3900
     },
     "LRCUSD": {
@@ -20122,7 +20122,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 380,
+      "long_position_limit": 460,
       "short_position_limit": 120
     },
     "NANOUSD": {
@@ -21490,7 +21490,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2400000,
-      "short_position_limit": 1300000
+      "short_position_limit": 1500000
     },
     "ORCAEUR": {
       "altname": "ORCAEUR",
@@ -25548,7 +25548,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 54000,
+      "long_position_limit": 48000,
       "short_position_limit": 34000
     },
     "RVVUSD": {
@@ -25682,7 +25682,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1300000,
-      "short_position_limit": 370000
+      "short_position_limit": 410000
     },
     "SAHARAEUR": {
       "altname": "SAHARAEUR",
@@ -26330,7 +26330,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4000000,
-      "short_position_limit": 3400000
+      "short_position_limit": 3800000
     },
     "SENTEUR": {
       "altname": "SENTEUR",
@@ -28754,7 +28754,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 150000,
-      "short_position_limit": 110000
+      "short_position_limit": 130000
     },
     "SUIUSD": {
       "altname": "SUIUSD",
@@ -29541,7 +29541,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 870000,
+      "long_position_limit": 960000,
       "short_position_limit": 380000
     },
     "TACUSD": {
@@ -30230,7 +30230,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 38000,
-      "short_position_limit": 27000
+      "short_position_limit": 30000
     },
     "TONUSD": {
       "altname": "TONUSD",
@@ -30823,8 +30823,8 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 2600000,
-      "short_position_limit": 2400000
+      "long_position_limit": 2300000,
+      "short_position_limit": 2100000
     },
     "TRXUSD": {
       "altname": "TRXUSD",
@@ -35796,7 +35796,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 7100000,
+      "long_position_limit": 6300000,
       "short_position_limit": 6100000
     },
     "XDPUSD": {
@@ -36813,7 +36813,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 170000,
+      "long_position_limit": 190000,
       "short_position_limit": 150000
     },
     "XRPRLUSD": {
@@ -37287,7 +37287,7 @@
       "tick_size": "0.1",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 12,
+      "long_position_limit": 14,
       "short_position_limit": 9
     },
     "XXBTZEUR": {
@@ -38083,7 +38083,7 @@
       "tick_size": "0.1",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 5,
+      "long_position_limit": 4,
       "short_position_limit": 3
     },
     "YGGEUR": {
