@@ -1,5 +1,5 @@
 {
-  "at": 1798383498,
+  "at": 1798400042,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -773,7 +773,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3400000,
-      "short_position_limit": 3000000
+      "short_position_limit": 2600000
     },
     "ADAUSDT": {
       "altname": "ADAUSDT",
@@ -2594,7 +2594,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 170000,
+      "long_position_limit": 190000,
       "short_position_limit": 190000
     },
     "APTUSD": {
@@ -7553,7 +7553,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2300000,
-      "short_position_limit": 1500000
+      "short_position_limit": 1700000
     },
     "CHZUSD": {
       "altname": "CHZUSD",
@@ -9610,7 +9610,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 980000,
+      "long_position_limit": 880000,
       "short_position_limit": 570000
     },
     "DOTUSDC": {
@@ -12488,7 +12488,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 510000,
+      "long_position_limit": 570000,
       "short_position_limit": 300000
     },
     "FILXBT": {
@@ -12521,7 +12521,7 @@
       "tick_size": "0.00000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 7000,
+      "long_position_limit": 7800,
       "short_position_limit": 5200
     },
     "FISEUR": {
@@ -13346,7 +13346,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 43000000,
+      "long_position_limit": 38000000,
       "short_position_limit": 20000000
     },
     "GAME2EUR": {
@@ -17559,7 +17559,7 @@
       "tick_size": "0.00000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 15000,
+      "long_position_limit": 13000,
       "short_position_limit": 3700
     },
     "LIONEUR": {
@@ -18361,7 +18361,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 1300000,
+      "long_position_limit": 1500000,
       "short_position_limit": 910000
     },
     "MANAUSDC": {
@@ -26329,7 +26329,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4000000,
+      "long_position_limit": 4500000,
       "short_position_limit": 3800000
     },
     "SENTEUR": {
