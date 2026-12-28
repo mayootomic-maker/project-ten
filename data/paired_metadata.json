@@ -1,5 +1,5 @@
 {
-  "at": 1798413235,
+  "at": 1798426375,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -8287,7 +8287,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 790000,
-      "short_position_limit": 480000
+      "short_position_limit": 530000
     },
     "CRVUSD": {
       "altname": "CRVUSD",
@@ -12680,7 +12680,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 3200000000,
-      "short_position_limit": 1100000000
+      "short_position_limit": 1300000000
     },
     "FLOWEUR": {
       "altname": "FLOWEUR",
@@ -12779,7 +12779,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 2600000,
-      "short_position_limit": 2600000
+      "short_position_limit": 2900000
     },
     "FLRUSD": {
       "altname": "FLRUSD",
@@ -20123,7 +20123,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 590,
-      "short_position_limit": 250
+      "short_position_limit": 420
     },
     "NANOUSD": {
       "altname": "NANOUSD",
@@ -20225,7 +20225,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 440000,
+      "long_position_limit": 390000,
       "short_position_limit": 310000
     },
     "NEIROEUR": {
@@ -28560,7 +28560,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 4300000,
-      "short_position_limit": 3000000
+      "short_position_limit": 2600000
     },
     "STRNUSD": {
       "altname": "STRNUSD",
@@ -30824,7 +30824,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1700000,
-      "short_position_limit": 1600000
+      "short_position_limit": 1400000
     },
     "TRXUSD": {
       "altname": "TRXUSD",
@@ -35097,7 +35097,7 @@
       "tick_size": "0.1",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 14,
+      "long_position_limit": 16,
       "short_position_limit": 16
     },
     "XBTDAI": {
