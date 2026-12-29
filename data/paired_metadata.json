@@ -1,5 +1,5 @@
 {
-  "at": 1798492252,
+  "at": 1798515748,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -1769,7 +1769,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 270000,
-      "short_position_limit": 220000
+      "short_position_limit": 190000
     },
     "ALICEEUR": {
       "altname": "ALICEEUR",
@@ -2630,7 +2630,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 370000,
-      "short_position_limit": 380000
+      "short_position_limit": 340000
     },
     "APUEUR": {
       "altname": "APUEUR",
@@ -13346,7 +13346,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 38000000,
+      "long_position_limit": 34000000,
       "short_position_limit": 20000000
     },
     "GAME2EUR": {
@@ -14522,7 +14522,7 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 8600000,
+      "long_position_limit": 7700000,
       "short_position_limit": 4300000
     },
     "HDXEUR": {
@@ -15468,7 +15468,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 86000,
-      "short_position_limit": 48000
+      "short_position_limit": 53000
     },
     "INUSD": {
       "altname": "INUSD",
@@ -16678,7 +16678,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 19000,
-      "short_position_limit": 19000
+      "short_position_limit": 17000
     },
     "KSMGBP": {
       "altname": "KSMGBP",
@@ -18208,7 +18208,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4300,
+      "long_position_limit": 3800,
       "short_position_limit": 3200
     },
     "LTCUSDT": {
@@ -22837,7 +22837,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 1600000,
-      "short_position_limit": 1100000
+      "short_position_limit": 1300000
     },
     "POLISEUR": {
       "altname": "POLISEUR",
@@ -30601,8 +30601,8 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 56000,
-      "short_position_limit": 42000
+      "long_position_limit": 62000,
+      "short_position_limit": 47000
     },
     "TRUMPUSD": {
       "altname": "TRUMPUSD",
