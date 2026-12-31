@@ -1,5 +1,5 @@
 {
-  "at": 1798736169,
+  "at": 1798756189,
   "pairs": {
     "0GEUR": {
       "altname": "0GEUR",
@@ -2411,8 +2411,8 @@
       "tick_size": "0.00001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 930000,
-      "short_position_limit": 210000
+      "long_position_limit": 1100000,
+      "short_position_limit": 240000
     },
     "APEUSDC": {
       "altname": "APEUSDC",
@@ -6661,7 +6661,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 26000,
+      "long_position_limit": 23000,
       "short_position_limit": 0
     },
     "CAMPEUR": {
@@ -8287,7 +8287,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 790000,
-      "short_position_limit": 650000
+      "short_position_limit": 720000
     },
     "CRVUSD": {
       "altname": "CRVUSD",
@@ -9378,7 +9378,7 @@
       "tick_size": "0.0000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 4600000,
+      "long_position_limit": 5200000,
       "short_position_limit": 0
     },
     "DOLOEUR": {
@@ -20188,7 +20188,7 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 89000,
+      "long_position_limit": 98000,
       "short_position_limit": 110000
     },
     "NEARUSD": {
@@ -23764,7 +23764,7 @@
       "tick_size": "0.000001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 150000000,
+      "long_position_limit": 130000000,
       "short_position_limit": 98000000
     },
     "PUPSEUR": {
@@ -30601,8 +30601,8 @@
       "tick_size": "0.0001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 69000,
-      "short_position_limit": 58000
+      "long_position_limit": 76000,
+      "short_position_limit": 64000
     },
     "TRUMPUSD": {
       "altname": "TRUMPUSD",
@@ -32703,7 +32703,7 @@
       "status": "online",
       "execution_venue": "international",
       "long_position_limit": 620000,
-      "short_position_limit": 460000
+      "short_position_limit": 510000
     },
     "USDTCHF": {
       "altname": "USDTCHF",
@@ -37938,7 +37938,7 @@
       "tick_size": "0.001",
       "status": "online",
       "execution_venue": "international",
-      "long_position_limit": 880,
+      "long_position_limit": 790,
       "short_position_limit": 640
     },
     "XZECZUSD": {
